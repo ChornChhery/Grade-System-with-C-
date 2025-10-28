@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "sqYKnT6h5cG57sN7MEmZJovGp54HOt4PQZuzsuYCPKE=",
+  "Hash": "rj8tXMnScdYPtIgCRQmuNG1cTU39VuyFiwOVreS8w7g=",
   "Source": "day2_GradeWeb",
   "BasePath": "_content/day2_GradeWeb",
   "Mode": "Default",
@@ -51,12 +51,12 @@
       "OriginalItemSpec": "/home/student/jame/c#/day2_GradeWeb/obj/Debug/net7.0/scopedcss/projectbundle/day2_GradeWeb.bundle.scp.css"
     },
     {
-      "Identity": "/home/student/jame/c#/day2_GradeWeb/wwwroot/css/site.css",
+      "Identity": "/home/student/jame/c#/day2_GradeWeb/wwwroot/css/style.css",
       "SourceId": "day2_GradeWeb",
       "SourceType": "Discovered",
       "ContentRoot": "/home/student/jame/c#/day2_GradeWeb/wwwroot/",
       "BasePath": "_content/day2_GradeWeb",
-      "RelativePath": "css/site.css",
+      "RelativePath": "css/style.css",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -65,7 +65,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/css/site.css"
+      "OriginalItemSpec": "wwwroot/css/style.css"
     },
     {
       "Identity": "/home/student/jame/c#/day2_GradeWeb/wwwroot/favicon.ico",

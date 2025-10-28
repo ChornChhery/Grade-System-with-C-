@@ -1,0 +1,19 @@
+@{
+    ViewData["Title"] = "Grade System Web"; 
+}
+
+<h1>Student Grade System Calculate</h1>
+
+<form method="post" asp-controller="Grade" asp-action="Grade_Cal">
+    <label>Name: </label>
+    <input type="text" name="name" required>
+
+    <label>ID: </label>
+    <input type="text" name="id" required>
+
+    <label>Subject Score: </label>
+    <input type="text" name="score" min="0" max="100" required>
+
+    <button type="submit">Submit</button>
+
+</form>

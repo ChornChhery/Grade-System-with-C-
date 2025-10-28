@@ -1,31 +1,46 @@
-﻿using System.Diagnostics;
-using Microsoft.AspNetCore.Mvc;
-using day2_GradeWeb.Models;
+﻿using Microsoft.AspNetCore.Mvc;
 
-namespace day2_GradeWeb.Controllers;
-
-public class HomeController : Controller
+namespace day2_GradeWeb
 {
-    private readonly ILogger<HomeController> _logger;
-
-    public HomeController(ILogger<HomeController> logger)
+    public class GradeController : Controller
     {
-        _logger = logger;
-    }
+        [HttpGet]
+        public IActionResult Index()
+        {
+            return View();
+        }
 
-    public IActionResult Index()
-    {
-        return View();
-    }
+        [HttpPost]
+        public IActionResult Grade_Cal(string name, string id, double score)
+        {
+            string grade;
+            if (score >= 80)
+            {
+                grade = "A";
+            }
+            else if (score >= 70)
+            {
+                grade = "B";
+            }
+            else if (score >= 60)
+            {
+                grade = "C";
+            }
+            else if (score >= 50)
+            {
+                grade = "D";
+            }
+            else
+            {
+                grade = "F";
+            }
 
-    public IActionResult Privacy()
-    {
-        return View();
-    }
+            ViewBag.Name = name;
+            ViewBag.ID = id;
+            ViewBag.Score = score;
+            ViewBag.Grade = grade;
 
-    [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
-    public IActionResult Error()
-    {
-        return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+            return View("Result");
+        }
     }
 }
